@@ -1,6 +1,6 @@
 # Hi there, I'm Vishal Patel 👋
 
-💻 Flutter & Android Enthusiast  
+💻 Flutter & Android Developer  
 🤖 Interested in AI-assisted development  
 📱 Building practical mobile and web solutions
 
@@ -10,13 +10,13 @@
 
 I'm a Computer Engineering student with a strong interest in software development and hands-on project building. I enjoy learning by doing, exploring new tools, and turning ideas into working applications.
 
-Most of my projects are built through continuous learning, experimentation, and the help of AI tools, which allows me to understand concepts faster and improve my development workflow.
+Most of my projects are built through continuous learning, experimentation, and AI-assisted development, helping me understand concepts faster and improve my workflow.
 
 Currently working on:
 - 🤖 AI Personal Assistant (Jarvis)
 - 🚖 Rickshaw Booking Application
 - 🛠 Service Provider Platform
-- ⚖️ AI Legal Document Analyzer
+- ⚖️ Legal Document Analyzer
 - 🏪 POS System Application
 
 ---
@@ -27,43 +27,45 @@ Currently working on:
 `Java` `Kotlin` `Dart` `SQL` `JavaScript`
 
 ### Mobile Development
-`Flutter` `Android Development`
+`Flutter` `Android Development` `Kotlin`
 
 ### Web Development
 `React.js` `HTML` `CSS`
 
 ### Database & Backend
-`Firebase` `Firestore` `SQL`
+`Firebase` `Firestore` `Firebase Authentication`
 
 ### APIs & Tools
-`REST APIs` `GitHub` `MapLibre` `OpenStreetMap` `OSRM`
+`REST APIs` `Google Authentication` `GitHub` `MapLibre` `OpenStreetMap` `OSRM`
 
 ---
 
 ## 🌟 Featured Projects
 
 ### 🤖 Jarvis AI Assistant
-An AI-powered assistant with voice interaction, wake-word detection, automation, memory, and real-time AI queries.
+An AI-powered assistant with voice interaction, wake-word detection, automation, memory, and real-time AI query support.
 
 **Tech:** Flutter, APIs, Speech-to-Text, Text-to-Speech
 
 ### 🚖 Rickshaw Booking App
-A real-time rickshaw booking application with driver tracking and map integration.
+A real-time rickshaw booking platform with driver tracking, booking system, and map integration.
 
 **Tech:** Flutter, SQL, OpenStreetMap, OSRM
 
 ### 🛠 Service Provider App
-A platform for connecting users with service providers featuring booking management and authentication.
+A platform connecting users with service providers through booking management and authentication.
 
 **Tech:** Kotlin, Firebase, Firestore
 
-### ⚖️ Legal Document AI
-AI-based legal document simplifier with multilingual support, risk scoring, and document analysis.
+### ⚖️ Legal Document Analyzer *(Hackathon Project)*
+AI-powered legal document simplifier with risk detection, summarization, and multilingual support.
+
+**Tech:** React.js, Python, Firebase, AI APIs
 
 ### 🏪 POS System App
-A billing and point-of-sale system designed to manage products, sales, and transactions.
+A mobile billing and point-of-sale system with QR scanning, inventory management, sales tracking, and Firebase integration.
 
-**Tech:** Flutter, APIs, Firebase, Firestore
+**Tech:** Flutter, Firebase, Firestore, APIs
 
 ---
 
@@ -72,13 +74,13 @@ A billing and point-of-sale system designed to manage products, sales, and trans
 - Android App Development
 - AI Integration
 - API Handling
-- Project Structuring
+- Scalable App Architecture
 
 ---
 
 ## 📫 Connect With Me
 
 📍 Mahad, Maharashtra, India  
-📧 vishalpatel.work25@gmail.com
+📧 **vishalpatel.work25@gmail.com**
 
 ⭐ *Always learning and building better projects step by step.*
