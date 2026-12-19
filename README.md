@@ -1,147 +1,134 @@
-# Hi there, I'm Vishal Patel 👋
+# Vishal Patel
 
-💻 **Software Developer | Flutter & Android | PHP Backend & ERP**  
-🤖 Exploring AI-powered applications and intelligent automation  
-🚀 Building practical mobile, web, and software solutions
+**Software Engineer & PHP/ERP Developer**  
+B.Tech Electronics and Computer Science student at Pillai University, Panvel, India.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge)](https://vishalpatel.unaux.com/)
-[![SkipSense](https://img.shields.io/badge/SkipSense-Explore%20Project-6C63FF?style=for-the-badge&logo=googleclassroom&logoColor=white)](https://skipsense.vums.site/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vishal-patel2007/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Vishal-codes-25)
+I build practical software across web, mobile, backend systems, enterprise applications, and AI integrations. My work focuses on turning ideas into usable applications through thoughtful backend design, API development, database engineering, and cross-platform development.
+
+[Portfolio](https://vishalpatel.me/) · [LinkedIn](https://www.linkedin.com/in/vishal-patel2007/) · [GitHub](https://github.com/Vishal-codes-25)
 
 ---
 
-## 🚀 About Me
+## About
 
-I'm a **B.Tech Electronics and Computer Science student at Pillai University, Panvel**, passionate about software development, problem-solving, and building real-world applications.
+I'm a B.Tech Electronics and Computer Science student with a Diploma background in Computer Engineering. I enjoy working across the software stack—from mobile interfaces and web applications to backend services, databases, and enterprise systems.
 
-I enjoy working across mobile and web development, backend systems, databases, and AI integrations. I believe in learning through hands-on development, experimenting with new technologies, and turning ideas into functional products.
+I learn by building: exploring unfamiliar technologies, solving implementation challenges, and developing projects that address practical problems. I'm particularly interested in backend engineering, ERP systems, AI-powered applications, and software architecture.
 
-I also use AI-assisted development tools to explore complex concepts, improve productivity, and build better software.
+**Areas I work with**
+- Web application and backend development
+- PHP, REST API design, and database-driven systems
+- Flutter and Android application development
+- Frappe Framework and ERPNext customization
+- AI API integrations and conversational application features
+- Database design, application security, and Docker-based development
 
-**Currently exploring and building:**
-- 🤖 **Jarvis AI Assistant** — A personal AI assistant with voice interaction, memory, and automation.
-- 🎓 **[SkipSense](https://skipsense.vums.site/)** — A smart attendance planning system that helps students manage attendance targets.
-- 🚖 **Rickshaw Booking Platform** — A location-based booking and fleet management solution.
-- 🛠️ **Service Provider Platform** — An Android application connecting customers with service providers.
-- ⚖️ **CoreNexus Legal AI** — An AI-powered legal document analysis and simplification platform.
-- 🏪 **POS & Billing System** — A billing and inventory management application.
+## Featured Projects
 
----
+### [SkipSense — By VUMS](https://skipsense.vums.site/)
+An attendance tracking and planning application designed to help students monitor attendance and plan lectures around a customizable attendance target.
 
-## 💻 Tech Stack
+**Focus:** Attendance calculations, lecture planning, attendance insights, and AI-assisted guidance.
 
-### Programming Languages
-`Java` `Kotlin` `Dart` `PHP` `Python` `JavaScript` `SQL`
+*SkipSense is not affiliated with or endorsed by Pillai University or Pillai College.*
 
-### Mobile Development
-`Flutter` `Android Development` `Kotlin` `Java`
+### Jarvis AI Assistant
+A Flutter-based personal AI assistant built around multi-provider AI integrations and conversational interaction.
 
-### Frontend Development
-`React.js` `Next.js` `HTML5` `CSS3` `JavaScript` `Tailwind CSS`
+**Work includes:** Conversation history and context management with SQLite, intent routing, speech-to-text and text-to-speech integration, wake-word functionality, and assistant personalization.
 
-### Backend Development
-`PHP` `FastAPI` `REST APIs` `CodeIgniter`
+**Technologies:** Flutter, Dart, SQLite, Kotlin, REST APIs, speech_to_text, flutter_tts, and Porcupine.
 
-### Databases & Cloud
-`MySQL` `Firebase` `Firestore` `SQLite`
+### CoreNexus Legal AI Analyzer
+An AI-assisted legal document analysis and simplification project developed for CodeBits 4.0.
 
-### AI & Integrations
-`OpenAI API` `Groq API` `Cohere` `AI Integration` `Speech-to-Text` `Text-to-Speech`
+**Focus:** Making complex legal text easier to understand through document analysis and AI-powered explanations.
 
-### ERP & Tools
-`Frappe Framework` `ERPNext` `Git` `GitHub` `Docker` `Postman`
+**Technologies:** Next.js, Tailwind CSS, FastAPI, Python, and AI API integrations.
 
-### Maps & Location Services
-`MapLibre` `OpenStreetMap` `OSRM` `Geolocation APIs`
+### Mahad Rickshaw / VahaniQ
+A location-based rickshaw and fleet-management project focused on booking workflows and fare estimation.
 
----
+**Reported field trial:** Tested with five rickshaws, with approximately 6% fare-estimation error in the trial.
 
-## 🌟 Featured Projects
+**Role:** Team Leader  
+**Technologies:** Flutter, PHP, MySQL, mapping and routing integrations.
 
-### 🤖 Jarvis — AI Personal Assistant
+### GRP ERP
+A modular ERP system built with the Frappe Framework and ERPNext ecosystem.
 
-A Flutter-based personal AI assistant designed to provide intelligent conversations and hands-free interaction.
+**Focus:** Enterprise structure, master data, and business workflows across modules including core, finance, materials management, production planning, quality management, and sales and distribution.
 
-**Features:** Voice interaction, wake-word detection, conversation memory, customizable personality, real-time search, and automation.
+**Technologies:** Frappe Framework, ERPNext, Python, JavaScript, and MariaDB/MySQL ecosystem.
 
-**Tech:** Flutter, Dart, REST APIs, SQLite, Speech-to-Text, Text-to-Speech, Kotlin
+### POS Billing System
+A PHP-based point-of-sale and billing application focused on billing workflows and inventory operations.
 
-### 🎓 [SkipSense — Smart Attendance Planner](https://skipsense.vums.site/)
+**Focus:** Barcode scanning, gift-card payment logic, inventory management, and sales workflows.
 
-[![Visit SkipSense](https://img.shields.io/badge/🌐_Visit_SkipSense-skipsense.vums.site-6C63FF?style=for-the-badge)](https://skipsense.vums.site/)
+**Technologies:** PHP, CodeIgniter, MySQL, and JavaScript.
 
-An attendance management and planning application designed to help students track attendance and plan their lectures around customizable attendance targets.
+### Other Projects
 
-**Focus:** Attendance tracking, attendance calculations, lecture planning, and intelligent attendance insights.
+Explore my GitHub repositories for additional work, including Android applications, web applications, and experiments:
 
-**Project branding:** SkipSense — By VUMS
+- [Coffee Cabin](https://github.com/Vishal-codes-25/coffee-cafe)
+- [Messaging Web App](https://github.com/Vishal-codes-25/messeging-web-app)
+- [Art Auction System](https://github.com/Vishal-codes-25/art-auction-system)
+- [Resume Analyzer](https://github.com/Vishal-codes-25/resume-analyzer)
+- [Kirana POS App](https://github.com/Vishal-codes-25/pos-system-app)
 
-### 🚖 Rickshaw Booking & Fleet Management
-
-A location-based rickshaw booking solution focused on connecting passengers and drivers while supporting fleet management and fare estimation.
-
-**Features:** Booking management, driver tracking, map integration, and fare optimization.
-
-**Tech:** Flutter, PHP, MySQL, OpenStreetMap, OSRM
-
-**Role:** Team Leader
-
-### 🛠️ Service Provider Platform
-
-An Android application that connects customers with service providers through a digital service discovery and booking experience.
-
-**Features:** Firebase authentication, provider profiles, service management, and booking workflows.
-
-**Tech:** Kotlin, Firebase Authentication, Firestore, Cloudinary
-
-### ⚖️ CoreNexus Legal AI — Legal Document Analyzer
-
-An AI-powered legal document analysis platform built during the CodeBits 4.0 hackathon.
-
-**Features:** Legal document simplification, risk detection, document summarization, and multilingual support.
-
-**Tech:** Next.js, Tailwind CSS, FastAPI, Python, Groq API, OpenAI API
-
-### 🏪 POS & Billing System
-
-A point-of-sale application focused on billing operations and inventory management.
-
-**Features:** Barcode scanning, gift card payments, inventory management, and sales workflows.
-
-**Tech:** PHP, CodeIgniter, MySQL, JavaScript
+Project availability, implementation details, and repository documentation may vary.
 
 ---
 
-## 📚 Currently Learning & Exploring
+## Technical Skills
 
-- Advanced Flutter and Android development
-- Scalable backend architecture and API development
-- AI agents, LLM integrations, and automation
-- ERP development with Frappe Framework and ERPNext
-- Database design and optimization
-- Docker and application deployment
-- Secure and maintainable software development
+| Area | Technologies |
+|---|---|
+| Languages | PHP, Python, Java, Kotlin, Dart, JavaScript, SQL |
+| Frontend | React.js, Next.js, HTML, CSS, Tailwind CSS |
+| Backend | PHP, CodeIgniter, FastAPI, REST APIs |
+| Mobile | Flutter, Android, Kotlin, Java |
+| Databases | MySQL, SQLite, Firebase Firestore |
+| AI integrations | OpenAI API, Groq API, Cohere, speech-to-text, text-to-speech |
+| ERP | Frappe Framework, ERPNext |
+| Tools | Git, GitHub, Docker, Postman |
+| Maps | MapLibre, OpenStreetMap, OSRM |
+
+## Education
+
+**B.Tech — Electronics and Computer Science**  
+Pillai University, Panvel, Maharashtra  
+Currently pursuing.
+
+**Diploma — Computer Engineering**  
+SMT Geeta D. Tatkare Polytechnic, Kolad, Maharashtra.
+
+## Experience
+
+**Internship — GrpTech Technologies Pvt. Ltd.**  
+29 May 2025 – 23 August 2025
+
+Internship dates are listed here; specific designation and responsibilities are not published until verified.
+
+## Currently Exploring
+
+- AI agents, LLM integrations, and application memory
+- Scalable backend systems and API architecture
+- ERP development with Frappe Framework
+- Database design, performance, and security
+- Flutter and Android application engineering
+- Docker and reliable application deployment
+
+## Connect
+
+- **Portfolio:** https://vishalpatel.me/
+- **LinkedIn:** https://www.linkedin.com/in/vishal-patel2007/
+- **GitHub:** https://github.com/Vishal-codes-25
+
+For project details, technical writing, and updates, visit my portfolio.
 
 ---
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vishal-codes-25&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishal-codes-25&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## 📫 Connect With Me
-
-📍 Mahad, Maharashtra, India  
-📧 **vishalpatel.work25@gmail.com**
-
-🌐 Portfolio: https://vishalpatel.unaux.com/  
-💼 LinkedIn: https://www.linkedin.com/in/vishal-patel2007/  
-🐙 GitHub: https://github.com/Vishal-codes-25
-
----
-
-⭐ *Just a developer who loves building things, solving problems, and learning along the way.*
+*Building useful software, learning through implementation, and improving one project at a time.*
