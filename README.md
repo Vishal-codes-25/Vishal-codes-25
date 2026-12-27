@@ -19,7 +19,7 @@ I'm a full-stack developer building web back-ends, modular ERP systems, Android 
 
 - **Where I work:** PHP, Python, Frappe/ERPNext, Flutter, Kotlin, React/Next.js  
 - **What I care about:** Understanding how systems work internally, avoiding framework magic, shipping clean, tested code  
-- **Currently:** Second-year B.Tech student, interning at GrpTech Technologies
+- **Currently:** Second-year B.Tech student (GrpTech internship completed May–Aug 2025)
 
 </div>
 
